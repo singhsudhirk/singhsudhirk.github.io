@@ -690,3 +690,45 @@ ul.papers li:hover {
   }
   .home-intro { width: 100%; }
 }
+
+/* 9. Teaching page: course rows with a green level tag */
+.course-list { margin-top: 0.5rem; }
+.course {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #eef0ec;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+.course:last-child { border-bottom: 0; }
+.course:hover { background: #eef6f0; }   /* same pale green as the papers */
+.course-title {
+  font-weight: 600;
+  color: #222;
+  line-height: 1.45;
+}
+.course-level {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #117a46;
+  background: #eef6f0;
+  border: 1px solid #c9dfd0;
+  border-radius: 999px;
+  vertical-align: 2px;
+}
+.course-when {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.2rem;
+}
+.course-note {
+  margin-top: 1.75rem;
+  padding: 0.85rem 1.1rem;
+  background: #f1f8f1;
+  border-left: 2px solid #117a46;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.92rem;
+  color: #444;
+}
