@@ -740,3 +740,11 @@ ul.papers li {
 /* 12. When jumping to Research, stop just below the sticky menu
        so the "Working Papers" heading isn't hidden behind it */
 #research { scroll-margin-top: 70px !important; }
+
+/* 13. "Welcome!" as a friendly opening line */
+.home-intro .welcome {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #134f2b;                      /* the dark green of your journal lines */
+  margin-bottom: 0.6rem !important;
+}
