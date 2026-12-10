@@ -40,6 +40,25 @@ Rochester, NY</p>
 
 
 
+<script>
+/* Menu underline follows the page: "Home" at the top, "Research" once the papers are in view */
+(function () {
+  var home = document.querySelector('.simple-nav a[href="/"]');
+  var research = document.querySelector('.simple-nav a[href="/#research"]');
+  var target = document.getElementById('research');
+  var nav = document.querySelector('.simple-nav');
+  if (!home || !research || !target || !nav) return;
+  function update() {
+    var inResearch = target.getBoundingClientRect().top <= nav.offsetHeight + 40;
+    if (inResearch) { research.setAttribute('aria-current', 'page'); home.removeAttribute('aria-current'); }
+    else { home.setAttribute('aria-current', 'page'); research.removeAttribute('aria-current'); }
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('hashchange', update);
+  update();
+})();
+</script>
+
 <div class="site-footer">
   <p>© 2026 Sudhir K. Singh | ssingh45@ur.rochester.edu</p>
 </div>
