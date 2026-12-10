@@ -625,8 +625,8 @@ ul.papers li::before {
 
 /* 2. Space between papers (no hover highlight) */
 ul.papers li {
-  padding: 0.65rem 0.9rem 0.7rem 1.2rem !important;
-  margin-bottom: 0.6rem !important;    /* 5. spacing now comes from the padding */
+  padding: 0.55rem 0.9rem 0.6rem 1.2rem !important;
+  margin-bottom: 0.65rem !important;   /* about 1.8rem (29px) between papers */
 }
 
 /* 3. Softer photo: rounder corners and a gentle shadow */
@@ -639,14 +639,6 @@ ul.papers li {
 .abstract-box {
   border-left: 2px solid #117a46 !important;
   border-radius: 0 6px 6px 0;
-}
-
-/* 6. Larger photo on phones (was capped at 180px) */
-@media (max-width: 768px) {
-  .profile-img {
-    width: 70% !important;
-    max-width: 260px !important;
-  }
 }
 
 /* 7. Status lines a shade darker, easier to read (was #8a8a80) */
@@ -740,11 +732,3 @@ ul.papers li {
 /* 12. When jumping to Research, stop just below the sticky menu
        so the "Working Papers" heading isn't hidden behind it */
 #research { scroll-margin-top: 70px !important; }
-
-/* 13. "Welcome!" as a friendly opening line */
-.home-intro .welcome {
-  font-size: 1.2rem;
-  font-weight: 600;
-  color: #134f2b;                      /* the dark green of your journal lines */
-  margin-bottom: 0.6rem !important;
-}
