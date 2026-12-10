@@ -1,9 +1,9 @@
-<div class="simple-nav">
-  <a href="/">Home</a> |
-  <a href="/#research">Research</a> |
-  <a href="/teaching.html">Teaching</a> |
+<nav class="simple-nav" aria-label="Main menu">
+  <a href="/" aria-current="page">Home</a>
+  <a href="/#research">Research</a>
+  <a href="/teaching.html">Teaching</a>
   <a href="Sudhir_Singh_CV.pdf" target="_blank">CV</a>
-</div>
+</nav>
 
 <img src="image.jpg" alt="Sudhir K Singh" class="profile-img">
 Welcome!
