@@ -1,3 +1,6 @@
+---
+title: Teaching
+---
 <nav class="simple-nav" aria-label="Main menu">
   <a href="/">Home</a>
   <a href="/#research">Research</a>
