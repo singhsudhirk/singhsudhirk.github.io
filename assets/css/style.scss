@@ -58,9 +58,12 @@ header a {
    =================================== */
 
 .simple-nav {
-  text-align: center;
-  margin: 0 0 40px 0;                  /* space below the menu */
-  padding-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 2rem;                   /* space between items (replaces the | bars) */
+  margin: 0 0 40px 0;
+  padding: 12px 0 14px 0;
   border-bottom: 1px solid #e5e5e5;    /* thin light line under the menu */
   font-size: 16px;
   position: sticky;                    /* stays at the top while scrolling */
@@ -72,16 +75,22 @@ header a {
 /* Menu links */
 .simple-nav a {
   color: #117a46;                      /* green */
-  text-decoration: none;
-  margin: 0 12px;                      /* space between menu items */
+  text-decoration: none !important;
   font-weight: 600;                    /* semi-bold */
-  transition: color 0.2s;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
 }
 
-/* Menu links on hover: darker green + underline */
+/* Menu links on hover: darker green + faint green line */
 .simple-nav a:hover {
   color: #095c32;
-  text-decoration: underline;
+  border-bottom-color: #c9dfd0;
+}
+
+/* Current page: green underline */
+.simple-nav a[aria-current="page"] {
+  border-bottom-color: #117a46;
 }
 
 
@@ -591,4 +600,93 @@ ul.papers li {
 /* No bullet symbol */
 ul.papers li::before {
   content: none !important;
+}
+
+
+/* ===================================
+   POLISH (December 2026)
+   Visual refinements; delete this section to go back to the previous look
+   =================================== */
+
+/* 1. Section headings ("Working Papers", ...): short green line underneath */
+.markdown-body h3 {
+  margin-top: 2.6rem !important;       /* 5. more space between sections */
+  margin-bottom: 1.1rem !important;
+}
+.markdown-body h3::after {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 2px;
+  background: #117a46;
+  border-radius: 2px;
+  margin-top: 0.45rem;
+}
+
+/* 2. Faint green highlight behind a paper when the mouse is over it */
+ul.papers li {
+  padding: 0.65rem 0.9rem 0.7rem 1.2rem !important;
+  margin-bottom: 0.6rem !important;    /* 5. spacing now comes from the padding */
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+ul.papers li:hover {
+  background: #eef6f0;                 /* same pale green as the button hover */
+}
+
+/* 3. Softer photo: rounder corners and a gentle shadow */
+.profile-img {
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(17, 122, 70, 0.12);
+}
+
+/* 4. Abstract box: green line on the left to match its pale green background */
+.abstract-box {
+  border-left: 2px solid #117a46 !important;
+  border-radius: 0 6px 6px 0;
+}
+
+/* 6. Larger photo on phones (was capped at 180px) */
+@media (max-width: 768px) {
+  .profile-img {
+    width: 70% !important;
+    max-width: 260px !important;
+  }
+}
+
+/* 7. Status lines a shade darker, easier to read (was #8a8a80) */
+.paper-status {
+  color: #666 !important;
+}
+
+/* 8. Home page: photo beside the intro text, running down to the last
+      line of the contact block (no text wrapping under the photo) */
+.home-hero {
+  display: flex;
+  gap: 30px;
+  align-items: stretch;
+  margin-bottom: 10px;
+}
+.home-hero .profile-img {
+  float: none !important;
+  flex: 0 0 230px;
+  width: 230px;
+  height: auto;
+  margin: 0 !important;
+  align-self: stretch;                  /* photo as tall as the text beside it */
+  object-fit: cover;                    /* fills that height without stretching */
+  object-position: center 20%;          /* keeps the face in frame */
+}
+.home-intro { flex: 1; min-width: 0; }
+.home-intro > :last-child { margin-bottom: 0 !important; }
+
+/* Phones: photo on top, centred, then the text */
+@media (max-width: 768px) {
+  .home-hero { flex-direction: column; align-items: center; gap: 18px; }
+  .home-hero .profile-img {
+    flex: none;
+    align-self: center;
+    object-fit: initial;
+  }
+  .home-intro { width: 100%; }
 }
