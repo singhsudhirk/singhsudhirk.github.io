@@ -623,15 +623,10 @@ ul.papers li::before {
   margin-top: 0.45rem;
 }
 
-/* 2. Faint green highlight behind a paper when the mouse is over it */
+/* 2. Space between papers (no hover highlight) */
 ul.papers li {
   padding: 0.65rem 0.9rem 0.7rem 1.2rem !important;
   margin-bottom: 0.6rem !important;    /* 5. spacing now comes from the padding */
-  border-radius: 8px;
-  transition: background 0.2s ease;
-}
-ul.papers li:hover {
-  background: #eef6f0;                 /* same pale green as the button hover */
 }
 
 /* 3. Softer photo: rounder corners and a gentle shadow */
@@ -696,27 +691,23 @@ ul.papers li:hover {
 .course {
   padding: 0.85rem 1rem;
   border-bottom: 1px solid #eef0ec;
-  border-radius: 8px;
-  transition: background 0.2s ease;
 }
 .course:last-child { border-bottom: 0; }
-.course:hover { background: #eef6f0; }   /* same pale green as the papers */
 .course-title {
   font-weight: 600;
   color: #222;
   line-height: 1.45;
 }
 .course-level {
-  display: inline-block;
-  margin-left: 0.5rem;
+  display: table;                      /* own line, under the course title */
+  margin-top: 0.3rem;
   padding: 0.05rem 0.55rem;
   font-size: 0.75rem;
   font-weight: 500;
   color: #117a46;
-  background: #eef6f0;
+  background: transparent;             /* white inside, like the paper buttons */
   border: 1px solid #c9dfd0;
   border-radius: 999px;
-  vertical-align: 2px;
 }
 .course-when {
   font-size: 0.9rem;
@@ -732,3 +723,20 @@ ul.papers li:hover {
   font-size: 0.92rem;
   color: #444;
 }
+
+/* 10. No "|" between the paper buttons (the buttons are already boxed) */
+.paper-meta .sep { display: none; }
+
+/* 11. Coauthor names: very faint dotted underline, so the links are visible */
+.paper-coauthors a {
+  text-decoration: underline dotted #c8c8c0 !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 3px;
+}
+.paper-coauthors a:hover {
+  text-decoration-color: #117a46 !important;
+}
+
+/* 12. When jumping to Research, stop just below the sticky menu
+       so the "Working Papers" heading isn't hidden behind it */
+#research { scroll-margin-top: 70px !important; }
