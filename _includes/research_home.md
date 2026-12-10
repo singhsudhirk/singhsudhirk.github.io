@@ -242,7 +242,7 @@
         <a href="#">PDF</a>
       </div>
       -->
-      <div class="paper-journal"><em>Indian Economic Review</em>, 2012, Vol. 47, No. 2 265-283</div>
+      <div class="paper-journal"><em>Indian Economic Review</em>, 2012, Vol. 47, No. 2, 265-283</div>
     </div>
   </li>
 
@@ -293,9 +293,9 @@
 
   <li>
     <div class="paper-body">
-      <strong>Longterm Effects of Conditional Cash Transfers on Mental Health</strong>
+      <strong>Long-term Effects of Conditional Cash Transfers on Mental Health</strong>
         <div class="paper-coauthors">with <a href="https://haluong.weebly.com/">Ha Luong</a></div>
-       <div class="paper-status">analyisis in progress</div>
+       <div class="paper-status">analysis in progress</div>
     </div>
   </li>
 
