@@ -674,6 +674,8 @@ ul.papers li {
     flex: none;
     align-self: center;
     object-fit: initial;
+    width: 88% !important;              /* large photo on phones */
+    max-width: 360px !important;
   }
   .home-intro { width: 100%; }
 }
