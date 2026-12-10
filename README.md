@@ -9,7 +9,7 @@
 <img src="image.jpg" alt="Sudhir K Singh" class="profile-img">
 
 <div class="home-intro">
-<p>Welcome!</p>
+<p class="welcome">Welcome!</p>
 
 <p>
 I am an economist and a postdoctoral researcher at the University of Rochester. My research is in development and labor economics, with a focus on agriculture, environment, health, and gender. I am also a Fellow of the Global Labor Organization (GLO). 
@@ -22,7 +22,7 @@ Previously, I was an economist and consultant at the World Bank Group, and also 
 
 <p><strong>Contact Information</strong><br>
 University of Rochester<br>
-Harkness Hall,<br>
+Harkness Hall<br>
 Rochester, NY</p>
 </div>
 </div>
