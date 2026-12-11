@@ -33,6 +33,27 @@ Rochester, NY</p>
     style="height:0; padding:0; margin:20px 0; font-size:0;">
 </h2>
 
+<!-- Section tabs: Working Papers (7) · Published Papers (7) · ... -->
+<nav class="paper-tabs" id="paper-tabs" aria-label="Jump to section"></nav>
+<script>
+/* Section tabs: one link per heading, with the number of papers in it */
+document.addEventListener('DOMContentLoaded', function () {
+  var nav = document.getElementById('paper-tabs');
+  if (!nav) return;
+  document.querySelectorAll('ul.papers').forEach(function (ul) {
+    var h = ul.previousElementSibling;
+    while (h && h.tagName !== 'H3') h = h.previousElementSibling;
+    if (!h) return;
+    if (!h.id) h.id = h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    var n = ul.querySelectorAll(':scope > li').length;
+    var a = document.createElement('a');
+    a.href = '#' + h.id;
+    a.innerHTML = h.textContent.trim() + ' <span class="paper-tabs-n">(' + n + ')</span>';
+    nav.appendChild(a);
+  });
+});
+</script>
+
 {% include research_home.md %}
 
 <script src="{{ '/assets/js/toggle.js' | relative_url }}"></script>
