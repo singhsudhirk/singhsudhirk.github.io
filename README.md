@@ -18,7 +18,13 @@ I am an economist and a postdoctoral researcher at the University of Rochester. 
 Previously, I was an economist and consultant at the World Bank Group, and also consulted for the International Food Policy Research Institute in Washington, D.C. 
 </p>
 
-<p>To learn more about my work, please see my <a href="/research.html">research</a> or download my <a href="Sudhir_Singh_CV.pdf" target="_blank">CV</a>.</p>
+<p>To learn more about my work, please see my <a href="/research.html">research</a> or download my CV.</p>
+
+<p class="contact-links">
+<a href="mailto:ssingh45@ur.rochester.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>Email</a>
+<a href="GOOGLE_SCHOLAR_LINK" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>Google Scholar</a>
+<a href="Sudhir_Singh_CV.pdf" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg>CV</a>
+</p>
 
 <p><strong>Contact Information</strong><br>
 University of Rochester<br>
@@ -81,7 +87,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <div class="site-footer">
-  <p>© 2026 Sudhir K. Singh | ssingh45@ur.rochester.edu</p>
+  <p>© 2026 Sudhir K. Singh | <a href="mailto:ssingh45@ur.rochester.edu">ssingh45@ur.rochester.edu</a></p>
 </div>
 
 <!--
