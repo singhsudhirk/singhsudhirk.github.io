@@ -6,6 +6,18 @@
 
 @import "{{ site.theme }}";
 
+/* ===================================
+   COLOR SCHEME: Rochester Blue (December 2026)
+   Every green value is kept on the line above its blue replacement,
+   marked "GREEN:". To go back to green, use your saved green copy
+   of this file, or swap those lines back.
+     #117a46 green        -> #003b71 Rochester Blue (PMS 541)
+     #095c32 dark green   -> #001e5f URochester Navy (hover)
+     #134f2b journal line -> #001e5f URochester Navy
+     #c9dfd0 / #eef6f0 / #f1f8f1 light greens -> #c4d3e3 / #eef3f8 / #f0f4f9 light blues
+   Gold accents (#e0b94f) are unchanged; they pair with Dandelion Yellow.
+   =================================== */
+
 
 /* ===================================
    HEADER & TITLE
@@ -41,7 +53,8 @@ header p {
 
 /* Links inside the header: green, no underline */
 header a {
-  color: #117a46 !important;
+  /* GREEN: color: #117a46 !important; */
+  color: #003b71 !important;
   text-decoration: none !important;
   text-decoration-line: none !important;
 }
@@ -74,7 +87,8 @@ header a {
 
 /* Menu links */
 .simple-nav a {
-  color: #117a46;                      /* green */
+  /* GREEN: color: #117a46; */
+  color: #003b71;                      /* blue */
   text-decoration: none !important;
   font-weight: 600;                    /* semi-bold */
   padding-bottom: 4px;
@@ -84,13 +98,16 @@ header a {
 
 /* Menu links on hover: darker green + faint green line */
 .simple-nav a:hover {
-  color: #095c32;
-  border-bottom-color: #c9dfd0;
+  /* GREEN: color: #095c32; */
+  color: #001e5f;
+  /* GREEN: border-bottom-color: #c9dfd0; */
+  border-bottom-color: #c4d3e3;
 }
 
 /* Current page: green underline */
 .simple-nav a[aria-current="page"] {
-  border-bottom-color: #117a46;
+  /* GREEN: border-bottom-color: #117a46; */
+  border-bottom-color: #003b71;
 }
 
 
@@ -114,14 +131,16 @@ header a {
 
 section a,
 a {
-  color: #117a46 !important;           /* green */
+  /* GREEN: color: #117a46 !important; */
+  color: #003b71 !important;           /* blue */
   text-decoration: none;
   transition: color 0.2s;
 }
 
 section a:hover,
 a:hover {
-  color: #095c32 !important;           /* darker green on hover */
+  /* GREEN: color: #095c32 !important; */
+  color: #001e5f !important;           /* darker blue on hover */
   text-decoration: underline;
 }
 
@@ -297,9 +316,11 @@ section p {
   font-family: inherit !important;     /* same font as the page */
   font-size: 12px !important;
   font-weight: 500 !important;
-  color: #117a46 !important;           /* green text */
+  /* GREEN: color: #117a46 !important; */
+  color: #003b71 !important;           /* blue text */
   background: transparent !important;
-  border: 1px solid #c9dfd0 !important;  /* light green border */
+  /* GREEN: border: 1px solid #c9dfd0 !important; */
+  border: 1px solid #c4d3e3 !important;  /* light blue border */
   border-radius: 4px !important;       /* slightly rounded corners */
   padding: 2px 9px !important;         /* space inside the box */
   line-height: 1.5 !important;
@@ -313,9 +334,12 @@ section p {
 /* Buttons on hover: pale green fill, darker border and text */
 .paper-meta a:hover,
 .abstract-toggle:hover {
-  background: #eef6f0 !important;
-  border-color: #117a46 !important;
-  color: #095c32 !important;
+  /* GREEN: background: #eef6f0 !important; */
+  background: #eef3f8 !important;
+  /* GREEN: border-color: #117a46 !important; */
+  border-color: #003b71 !important;
+  /* GREEN: color: #095c32 !important; */
+  color: #001e5f !important;
   text-decoration: none !important;
 }
 
@@ -344,8 +368,10 @@ section p {
 .abstract-box {
   margin-top: 10px;
   padding: 10px 14px;
-  background: #f1f8f1;                 /* pale green background */
-  border-left: 2px solid #117a46;
+  /* GREEN: background: #f1f8f1; */
+  background: #f0f4f9;                 /* pale blue background */
+  /* GREEN: border-left: 2px solid #117a46; */
+  border-left: 2px solid #003b71;
   font-size: 0.92em;
   line-height: 1.6;
   color: #444;
@@ -379,7 +405,8 @@ html {
  /* color: #4a4a44;*/
   /*   color: #14532d !important;   */        /* very dark green */
   /* color:  #104527 !important; */ 
-      color: #134f2b !important;            /* very dark green 5% darker*/
+      /* GREEN: color: #134f2b !important; */
+      color: #001e5f !important;            /* very dark blue 5% darker*/
      /* color:  #124b29 !important;      */        /* very dark green 10% darker*/
 
     margin-top: 0.15rem;
@@ -537,7 +564,8 @@ ul.papers li::before {
 
 /* Linked titles on hover: turn green */
 .paper-body strong a:hover {
-  color: #117a46 !important;
+  /* GREEN: color: #117a46 !important; */
+  color: #003b71 !important;
 }
 
 
@@ -618,7 +646,8 @@ ul.papers li::before {
   display: block;
   width: 36px;
   height: 2px;
-  background: #117a46;
+  /* GREEN: background: #117a46; */
+  background: #003b71;
   border-radius: 2px;
   margin-top: 0.45rem;
 }
@@ -632,12 +661,14 @@ ul.papers li {
 /* 3. Softer photo: rounder corners and a gentle shadow */
 .profile-img {
   border-radius: 10px;
-  box-shadow: 0 6px 20px rgba(17, 122, 70, 0.12);
+  /* GREEN: box-shadow: 0 6px 20px rgba(17, 122, 70, 0.12); */
+  box-shadow: 0 6px 20px rgba(0, 59, 113, 0.12);
 }
 
 /* 4. Abstract box: green line on the left to match its pale green background */
 .abstract-box {
-  border-left: 2px solid #117a46 !important;
+  /* GREEN: border-left: 2px solid #117a46 !important; */
+  border-left: 2px solid #003b71 !important;
   border-radius: 0 6px 6px 0;
 }
 
@@ -698,9 +729,11 @@ ul.papers li {
   padding: 0.05rem 0.55rem;
   font-size: 0.75rem;
   font-weight: 500;
-  color: #117a46;
+  /* GREEN: color: #117a46; */
+  color: #003b71;
   background: transparent;             /* white inside, like the paper buttons */
-  border: 1px solid #c9dfd0;
+  /* GREEN: border: 1px solid #c9dfd0; */
+  border: 1px solid #c4d3e3;
   border-radius: 999px;
 }
 .course-when {
@@ -711,8 +744,10 @@ ul.papers li {
 .course-note {
   margin-top: 1.75rem;
   padding: 0.85rem 1.1rem;
-  background: #f1f8f1;
-  border-left: 2px solid #117a46;
+  /* GREEN: background: #f1f8f1; */
+  background: #f0f4f9;
+  /* GREEN: border-left: 2px solid #117a46; */
+  border-left: 2px solid #003b71;
   border-radius: 0 6px 6px 0;
   font-size: 0.92rem;
   color: #444;
@@ -728,7 +763,8 @@ ul.papers li {
   text-underline-offset: 3px;
 }
 .paper-coauthors a:hover {
-  text-decoration-color: #117a46 !important;
+  /* GREEN: text-decoration-color: #117a46 !important; */
+  text-decoration-color: #003b71 !important;
 }
 
 /* 12. When jumping to Research, stop just below the sticky menu
@@ -744,7 +780,8 @@ ul.papers li {
   font-size: 0.95rem;
 }
 .paper-tabs a {
-  color: #117a46 !important;
+  /* GREEN: color: #117a46 !important; */
+  color: #003b71 !important;
   font-weight: 500;
   text-decoration: none !important;
 }
@@ -789,12 +826,14 @@ header h1 {
   color: #4a4a44 !important;           /* dark grey text */
   text-decoration: none !important;
 }
-.contact-links a:hover { color: #117a46 !important; text-decoration: underline !important; }
+/* GREEN: .contact-links a:hover { color: #117a46 !important; text-decoration: underline !important; } */
+.contact-links a:hover { color: #003b71 !important; text-decoration: underline !important; }
 .contact-links svg {
   width: 1.05em;
   height: 1.05em;
   fill: none;
-  stroke: #117a46;                     /* green icons */
+  /* GREEN: stroke: #117a46; */
+  stroke: #003b71;                     /* blue icons */
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
