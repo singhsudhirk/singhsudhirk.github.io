@@ -255,7 +255,7 @@
 
    
 
-<h3 style="border-bottom: none !important;">Selected Work in Progress</h3>
+<h3 style="border-bottom: none !important;">Work in Progress</h3>
 
 
 
