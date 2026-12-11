@@ -740,7 +740,7 @@ ul.papers li {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem 1.5rem;
-  margin: 0 0 1.25rem 0;
+  margin: 2.2rem 0 1.25rem 0;          /* clear space above, so the tabs don't run into the contact links */
   font-size: 0.95rem;
 }
 .paper-tabs a {
@@ -773,3 +773,29 @@ header h1 {
 /* 16. Menu underline in the same gold: current page, plus a faint gold on hover */
 .simple-nav a:hover { border-bottom-color: #f0dfa8; }
 .simple-nav a[aria-current="page"] { border-bottom-color: #e0b94f; }
+
+/* 17. Email · Google Scholar · CV links under the contact details */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.4rem;
+  margin-top: 0.9rem !important;
+}
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+  color: #4a4a44 !important;           /* dark grey text */
+  text-decoration: none !important;
+}
+.contact-links a:hover { color: #117a46 !important; text-decoration: underline !important; }
+.contact-links svg {
+  width: 1.05em;
+  height: 1.05em;
+  fill: none;
+  stroke: #117a46;                     /* green icons */
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
