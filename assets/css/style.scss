@@ -13,7 +13,7 @@
    of this file, or swap those lines back.
      #117a46 green        -> #003b71 Rochester Blue (PMS 541)
      #095c32 dark green   -> #001e5f URochester Navy (hover)
-     #134f2b journal line -> #00143f very dark navy
+     #134f2b journal line -> #001e5f URochester Navy
      #c9dfd0 / #eef6f0 / #f1f8f1 light greens -> #c4d3e3 / #eef3f8 / #f0f4f9 light blues
    Gold accents (#e0b94f) are unchanged; they pair with Dandelion Yellow.
    =================================== */
@@ -406,8 +406,9 @@ html {
   /*   color: #14532d !important;   */        /* very dark green */
   /* color:  #104527 !important; */ 
       /* GREEN: color: #134f2b !important; */
-      /* color: #001e5f !important; */      /* navy (first blue version) */
-      color: #00143f !important;            /* very dark navy, darker than links and hover */
+      color: #001e5f !important;            /* navy (first blue version) */
+      /* color: #2b4c7e !important; */      /* Rochester Blue: softer medium blue, easier to read */
+      /* color: #00143f !important; */      /* very dark navy, darker than links and hover */
       /* color: #000d2b !important; */      /* even darker, almost black-blue */
      /* color:  #124b29 !important;      */        /* very dark green 10% darker*/
 
