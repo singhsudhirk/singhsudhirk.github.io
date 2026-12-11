@@ -769,3 +769,7 @@ header h1 {
 
 /* 15. Gold heading underlines (gold from the icon) instead of green */
 .markdown-body h3::after { background: #e0b94f; }
+
+/* 16. Menu underline in the same gold: current page, plus a faint gold on hover */
+.simple-nav a:hover { border-bottom-color: #f0dfa8; }
+.simple-nav a[aria-current="page"] { border-bottom-color: #e0b94f; }
