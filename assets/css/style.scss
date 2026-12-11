@@ -626,7 +626,7 @@ ul.papers li::before {
 /* 2. Space between papers (no hover highlight) */
 ul.papers li {
   padding: 0.55rem 0.9rem 0.6rem 1.2rem !important;
-  margin-bottom: 0.5rem !important;    /* about 1.65rem (26px) between papers; was 0.65rem (29px) */
+  margin-bottom: 0.35rem !important;   /* about 1.5rem (24px) between papers */
 }
 
 /* 3. Softer photo: rounder corners and a gentle shadow */
