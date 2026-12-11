@@ -799,3 +799,6 @@ header h1 {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
+/* 18. Home intro: a little less space between paragraphs (was about 16px) */
+.home-intro p { margin-top: 0; margin-bottom: 10px; }
