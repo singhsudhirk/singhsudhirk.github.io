@@ -157,6 +157,19 @@
 
   <li>
     <div class="paper-body">
+      <strong><a href="https://www.nature.com/articles/s41390-026-05603-2">Sources of Practice Variation in Febrile Infants Aged 8–60 Days: A Multi-Level Analysis</a></strong>
+      <div class="paper-coauthors">with J. P. Yaeger, T. Love, &amp; K. A. Fiscella</div>
+      <!-- ungated PDF: put the link in place of #, then remove the comment markers
+      <div class="paper-meta">
+        <a href="#">PDF</a>
+      </div>
+      -->
+      <div class="paper-journal"><em>Pediatric Research</em>, 2026</div>
+    </div>
+  </li>
+
+  <li>
+    <div class="paper-body">
       <strong><a href="https://www.tandfonline.com/doi/abs/10.1080/00220388.2022.2043278">Addressing Declining Female Labor Force Participation in India: Does Political Empowerment Make a Difference?</a></strong>
       <div class="paper-coauthors">with K. Deininger, S. Jin, &amp; H. K. Nagarajan</div>
       <!-- ungated PDF: put the link in place of #, then remove the comment markers
