@@ -226,6 +226,18 @@ section p {
   margin: 10px 0;
 }
 
+/* Links in the footer (e.g. email): same muted gray as the footer text,
+   not blue. On hover: a little darker gray with an underline */
+.site-footer a,
+.site-footer a:visited {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+.site-footer a:hover {
+  color: #666 !important;
+  text-decoration: underline !important;
+}
+
 
 /* ===================================
    DESKTOP LAYOUT (720px and wider)
