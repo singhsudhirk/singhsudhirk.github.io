@@ -8,14 +8,10 @@
 
 /* ===================================
    COLOR SCHEME: Rochester Blue (December 2026)
-   Every green value is kept on the line above its blue replacement,
-   marked "GREEN:". To go back to green, use your saved green copy
-   of this file, or swap those lines back.
-     #117a46 green        -> #003b71 Rochester Blue (PMS 541)
-     #095c32 dark green   -> #001e5f URochester Navy (hover)
-     #134f2b journal line -> #001e5f URochester Navy
-     #c9dfd0 / #eef6f0 / #f1f8f1 light greens -> #c4d3e3 / #eef3f8 / #f0f4f9 light blues
-   Gold accents (#e0b94f) are unchanged; they pair with Dandelion Yellow.
+     #003b71 Rochester Blue: links, menu, buttons, icons
+     #001e5f URochester Navy: hover color and journal line
+     #c4d3e3 / #eef3f8 / #f0f4f9 light blues: borders, hover fill, abstract box
+     #e0b94f gold: heading and menu underlines (matches the icon)
    =================================== */
 
 
@@ -51,9 +47,8 @@ header p {
   margin-bottom: 0 !important;
 }
 
-/* Links inside the header: green, no underline */
+/* Links inside the header: blue, no underline */
 header a {
-  /* GREEN: color: #117a46 !important; */
   color: #003b71 !important;
   text-decoration: none !important;
   text-decoration-line: none !important;
@@ -87,7 +82,6 @@ header a {
 
 /* Menu links */
 .simple-nav a {
-  /* GREEN: color: #117a46; */
   color: #003b71;                      /* blue */
   text-decoration: none !important;
   font-weight: 600;                    /* semi-bold */
@@ -96,17 +90,14 @@ header a {
   transition: border-color 0.2s, color 0.2s;
 }
 
-/* Menu links on hover: darker green + faint green line */
+/* Menu links on hover: darker blue (underline color set in POLISH 16) */
 .simple-nav a:hover {
-  /* GREEN: color: #095c32; */
   color: #001e5f;
-  /* GREEN: border-bottom-color: #c9dfd0; */
   border-bottom-color: #c4d3e3;
 }
 
-/* Current page: green underline */
+/* Current page: underline (gold, set in POLISH 16) */
 .simple-nav a[aria-current="page"] {
-  /* GREEN: border-bottom-color: #117a46; */
   border-bottom-color: #003b71;
 }
 
@@ -131,7 +122,6 @@ header a {
 
 section a,
 a {
-  /* GREEN: color: #117a46 !important; */
   color: #003b71 !important;           /* blue */
   text-decoration: none;
   transition: color 0.2s;
@@ -139,7 +129,6 @@ a {
 
 section a:hover,
 a:hover {
-  /* GREEN: color: #095c32 !important; */
   color: #001e5f !important;           /* darker blue on hover */
   text-decoration: underline;
 }
@@ -158,7 +147,7 @@ a:hover {
   margin-top: 0.15rem;                 /* small gap above */
 }
 
-/* Any link inside a status line stays gray, not green */
+/* Any link inside a status line stays gray, not blue */
 .paper-status a {
   color: #666 !important;
   font-style: italic;
@@ -328,10 +317,8 @@ section p {
   font-family: inherit !important;     /* same font as the page */
   font-size: 12px !important;
   font-weight: 500 !important;
-  /* GREEN: color: #117a46 !important; */
   color: #003b71 !important;           /* blue text */
   background: transparent !important;
-  /* GREEN: border: 1px solid #c9dfd0 !important; */
   border: 1px solid #c4d3e3 !important;  /* light blue border */
   border-radius: 4px !important;       /* slightly rounded corners */
   padding: 2px 9px !important;         /* space inside the box */
@@ -343,14 +330,11 @@ section p {
   gap: 4px;                            /* space between ▶ and "Abstract" */
 }
 
-/* Buttons on hover: pale green fill, darker border and text */
+/* Buttons on hover: pale blue fill, darker border and text */
 .paper-meta a:hover,
 .abstract-toggle:hover {
-  /* GREEN: background: #eef6f0 !important; */
   background: #eef3f8 !important;
-  /* GREEN: border-color: #117a46 !important; */
   border-color: #003b71 !important;
-  /* GREEN: color: #095c32 !important; */
   color: #001e5f !important;
   text-decoration: none !important;
 }
@@ -380,9 +364,7 @@ section p {
 .abstract-box {
   margin-top: 10px;
   padding: 10px 14px;
-  /* GREEN: background: #f1f8f1; */
   background: #f0f4f9;                 /* pale blue background */
-  /* GREEN: border-left: 2px solid #117a46; */
   border-left: 2px solid #003b71;
   font-size: 0.92em;
   line-height: 1.6;
@@ -414,17 +396,11 @@ html {
 /* Journal line: journal name, year, volume, pages */
 .paper-journal {
   font-size: 0.88rem;
- /* color: #4a4a44;*/
-  /*   color: #14532d !important;   */        /* very dark green */
-  /* color:  #104527 !important; */ 
-      /* GREEN: color: #134f2b !important; */
-      color: #001e5f !important;            /* navy (first blue version) */
-      /* color: #2b4c7e !important; */      /* Rochester Blue: softer medium blue, easier to read */
-      /* color: #00143f !important; */      /* very dark navy, darker than links and hover */
-      /* color: #000d2b !important; */      /* even darker, almost black-blue */
-     /* color:  #124b29 !important;      */        /* very dark green 10% darker*/
-
-    margin-top: 0.15rem;
+  color: #001e5f !important;           /* navy */
+  /* color: #2b4c7e !important; */     /* Rochester Blue: softer medium blue, easier to read */
+  /* color: #00143f !important; */     /* very dark navy */
+  /* color: #000d2b !important; */     /* even darker, almost black-blue */
+  margin-top: 0.15rem;
 }
 
 /* Journal name only (the part inside <em>) */
@@ -471,7 +447,7 @@ html {
 
 /* Abstract box: hidden until "Abstract" is clicked.
    These values win over the first .abstract-box rule;
-   the pale green background and max-width from that rule still apply */
+   the pale blue background and max-width from that rule still apply */
 .abstract-box {
   display: none;                       /* hidden by default; your script shows it */
   margin-top: 0.7rem;
@@ -577,9 +553,8 @@ ul.papers li::before {
   transition: color 0.2s ease;
 }
 
-/* Linked titles on hover: turn green */
+/* Linked titles on hover: turn blue */
 .paper-body strong a:hover {
-  /* GREEN: color: #117a46 !important; */
   color: #003b71 !important;
 }
 
@@ -614,7 +589,7 @@ ul.papers li {
   padding-bottom: 8px;
 }
 
-/* Co-author name links: same gray as the co-author line, no green */
+/* Co-author name links: same gray as the co-author line, not blue */
 .paper-coauthors a,
 .paper-coauthors a:hover,
 .paper-coauthors a:visited,
@@ -651,7 +626,7 @@ ul.papers li::before {
    Visual refinements; delete this section to go back to the previous look
    =================================== */
 
-/* 1. Section headings ("Working Papers", ...): short green line underneath */
+/* 1. Section headings ("Working Papers", ...): short line underneath (gold, set in 15) */
 .markdown-body h3 {
   margin-top: 2.6rem !important;       /* 5. more space between sections */
   margin-bottom: 1.1rem !important;
@@ -661,7 +636,6 @@ ul.papers li::before {
   display: block;
   width: 36px;
   height: 2px;
-  /* GREEN: background: #117a46; */
   background: #003b71;
   border-radius: 2px;
   margin-top: 0.45rem;
@@ -676,13 +650,11 @@ ul.papers li {
 /* 3. Softer photo: rounder corners and a gentle shadow */
 .profile-img {
   border-radius: 10px;
-  /* GREEN: box-shadow: 0 6px 20px rgba(17, 122, 70, 0.12); */
   box-shadow: 0 6px 20px rgba(0, 59, 113, 0.12);
 }
 
-/* 4. Abstract box: green line on the left to match its pale green background */
+/* 4. Abstract box: blue line on the left to match its pale blue background */
 .abstract-box {
-  /* GREEN: border-left: 2px solid #117a46 !important; */
   border-left: 2px solid #003b71 !important;
   border-radius: 0 6px 6px 0;
 }
@@ -726,7 +698,7 @@ ul.papers li {
   .home-intro { width: 100%; }
 }
 
-/* 9. Teaching page: course rows with a green level tag */
+/* 9. Teaching page: course rows with a blue level tag */
 .course-list { margin-top: 0.5rem; }
 .course {
   padding: 0.85rem 1rem;
@@ -744,10 +716,8 @@ ul.papers li {
   padding: 0.05rem 0.55rem;
   font-size: 0.75rem;
   font-weight: 500;
-  /* GREEN: color: #117a46; */
   color: #003b71;
   background: transparent;             /* white inside, like the paper buttons */
-  /* GREEN: border: 1px solid #c9dfd0; */
   border: 1px solid #c4d3e3;
   border-radius: 999px;
 }
@@ -759,9 +729,7 @@ ul.papers li {
 .course-note {
   margin-top: 1.75rem;
   padding: 0.85rem 1.1rem;
-  /* GREEN: background: #f1f8f1; */
   background: #f0f4f9;
-  /* GREEN: border-left: 2px solid #117a46; */
   border-left: 2px solid #003b71;
   border-radius: 0 6px 6px 0;
   font-size: 0.92rem;
@@ -778,7 +746,6 @@ ul.papers li {
   text-underline-offset: 3px;
 }
 .paper-coauthors a:hover {
-  /* GREEN: text-decoration-color: #117a46 !important; */
   text-decoration-color: #003b71 !important;
 }
 
@@ -795,13 +762,36 @@ ul.papers li {
   font-size: 0.95rem;
 }
 .paper-tabs a {
-  /* GREEN: color: #117a46 !important; */
   color: #003b71 !important;
   font-weight: 500;
   text-decoration: none !important;
 }
 .paper-tabs a:hover { text-decoration: underline !important; }
-.paper-tabs-n { color: #666; font-weight: 400; font-size: 0.85em; }
+/* -----------------------------------
+   PAPER COUNTS: the numbers after the tab names,
+   e.g. "Working Papers (7)"
+   Right now the counts are HIDDEN.
+
+   Only one of the two lines below should be active.
+   A line wrapped in comment marks is switched off:
+   the opening mark is  slash-star  and the closing mark is  star-slash.
+   (They can't be typed inside this note, or the note would break.)
+
+   TO SHOW THE COUNTS AGAIN:
+     1. SHOW line: delete the opening mark at the start
+        and the closing mark at the end.
+     2. HIDE line: put an opening mark at the start
+        and a closing mark at the end.
+
+   TO HIDE THEM AGAIN: do the opposite.
+   ----------------------------------- */
+
+/* SHOW line (switched off now): */
+/* .paper-tabs-n { color: #666; font-weight: 400; font-size: 0.85em; } */
+
+/* HIDE line (active now): */
+.paper-tabs-n { display: none; }
+
 /* When a tab is clicked, stop just below the sticky menu */
 .markdown-body h3[id] { scroll-margin-top: 70px; }
 
@@ -819,7 +809,7 @@ header h1 {
   letter-spacing: 0.005em;
 }
 
-/* 15. Gold heading underlines (gold from the icon) instead of green */
+/* 15. Gold heading underlines (gold from the icon) */
 .markdown-body h3::after { background: #e0b94f; }
 
 /* 16. Menu underline in the same gold: current page, plus a faint gold on hover */
@@ -841,13 +831,11 @@ header h1 {
   color: #4a4a44 !important;           /* dark grey text */
   text-decoration: none !important;
 }
-/* GREEN: .contact-links a:hover { color: #117a46 !important; text-decoration: underline !important; } */
 .contact-links a:hover { color: #003b71 !important; text-decoration: underline !important; }
 .contact-links svg {
   width: 1.05em;
   height: 1.05em;
   fill: none;
-  /* GREEN: stroke: #117a46; */
   stroke: #003b71;                     /* blue icons */
   stroke-width: 1.8;
   stroke-linecap: round;
