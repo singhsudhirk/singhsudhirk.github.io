@@ -763,7 +763,8 @@ ul.papers li {
 }
 .paper-tabs a {
   color: #003b71 !important;
-  font-weight: 500;
+  /* font-weight: 500; */              /* previous: lighter-looking */
+  font-weight: 600;                    /* semi-bold, same as the menu */
   text-decoration: none !important;
 }
 .paper-tabs a:hover { text-decoration: underline !important; }
